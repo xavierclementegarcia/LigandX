@@ -1,0 +1,28 @@
+package:
+  name: ligandx
+  version: "1.0.0"
+source:
+  path: .
+build:
+  noarch: python
+  script: "{{ PYTHON }} -m pip install . -vv"
+  entry_points:
+    - ligandx = LigandX:main
+requirements:
+  host:
+    - python >=3.8
+    - pip
+    - setuptools
+  run:
+    - python >=3.8
+    - rdkit
+    - pandas
+    - openpyxl
+    - requests
+    - meeko
+    - gemmi
+    - openbabel
+about:
+  home: https://github.com/xavierclementegarcia/LigandX
+  license: MIT
+  summary: "Automated ligand preparation pipeline for molecular docking"

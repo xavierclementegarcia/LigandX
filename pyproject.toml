@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ligandx"
+version = "1.0.0"
+description = "LigandX - automated ligand preparation pipeline for molecular docking (fetch, optimize, convert)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+authors = [
+{ name = "Xavier Clemente García Cevallos" },
+]
+keywords = ["molecular-docking", "ligand-preparation", "cheminformatics", "rdkit"]
+dependencies = [
+    "rdkit",
+    "pandas",
+    "openpyxl",
+    "requests",
+]
+
+[project.urls]
+Homepage = "https://xavierclementegarcia.github.io/"
+Repository = "https://github.com/xavierclementegarcia/LigandX"
+
+[project.optional-dependencies]
+pdbqt = ["meeko", "gemmi"]
+
+[project.scripts]
+ligandx = "LigandX:main"
+
+[tool.setuptools]
+py-modules = ["LigandX"]
