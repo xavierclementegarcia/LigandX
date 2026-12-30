@@ -192,11 +192,6 @@ ligandx` brings the complete toolkit in one step.
 
 ### Install from PyPI
 
-> **Status: pending publication.** This section is ready for the day LigandX
-> is published on PyPI as `ligandx`.
-
-Once published:
-
 ```bash
 # Linux / macOS
 python3 -m pip install ligandx
